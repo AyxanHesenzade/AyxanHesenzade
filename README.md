@@ -14,8 +14,13 @@ I build enterprise ERP frontends with React.js and mobile apps with React Native
 **Web:** React.js · JavaScript · TypeScript · Redux Toolkit · Ant Design · Tailwind CSS · AG Grid
 **Backend & tools:** REST APIs · Firebase · Supabase · Git · GitLab · Postman · Figma
 
-## Featured project
+## Featured projects
 **[Domino Assistant](https://github.com/AyxanHesenzade/domino-assistant)**: a helper app for 101 and Telefon domino games that recommends moves using Monte Carlo simulation. Expo, React Native, TypeScript, Zustand. [Live demo](https://domino-gold-seven.vercel.app/)
+
+**Flutter state management series** (small apps with unit tests):
+- [flutter-bloc-todo](https://github.com/AyxanHesenzade/flutter-bloc-todo): todo app with BLoC ()
+- [flutter-provider-users](https://github.com/AyxanHesenzade/flutter-provider-users): users directory with Provider and a REST API
+- [flutter-riverpod-expense](https://github.com/AyxanHesenzade/flutter-riverpod-expense): expense tracker with Riverpod and local persistence
 
 ## Connect
 [LinkedIn](https://linkedin.com/in/ayxan-hasanzade)
